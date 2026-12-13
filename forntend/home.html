@@ -1,0 +1,57 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bus Ticket Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2>BusBooking</h2>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">My Bookings</a>
+            <a href="#">Login</a>
+        </nav>
+    </header>
+
+    <section class="search-section">
+        <h1>Book Your Bus Ticket</h1>
+        <p>Travel comfortably to your destination</p>
+
+        <form id="searchForm">
+            <input type="text" id="from"
+                placeholder="From" required>
+
+            <input type="text" id="to"
+                placeholder="To" required>
+
+            <input type="date" id="date" required>
+
+            <button type="submit">Search Buses</button>
+        </form>
+    </section>
+
+    <section class="results">
+        <h2>Available Buses</h2>
+
+        <div id="busResults">
+            <p>Search for buses to see available options.</p>
+        </div>
+    </section>
+
+    <section class="seat-section">
+        <h2>Select Your Seats</h2>
+        <div id="seats"></div>
+
+        <p>Selected Seats: <span id="selectedSeats">None</span></p>
+        <h3>Total: ₹<span id="total">0</span></h3>
+
+        <button id="bookBtn">Book Ticket</button>
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

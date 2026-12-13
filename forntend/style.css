@@ -1,0 +1,83 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+}
+
+header {
+    background-color: #174ea6;
+    color: white;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.search-section {
+    text-align: center;
+    background-color: white;
+    padding: 50px 20px;
+}
+
+input {
+    padding: 12px;
+    margin: 8px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    padding: 12px 20px;
+    background-color: #174ea6;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0d3475;
+}
+
+.results, .seat-section {
+    margin: 30px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+}
+
+.bus-card {
+    border: 1px solid #ddd;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 6px;
+}
+
+.seat {
+    width: 45px;
+    height: 40px;
+    margin: 5px;
+    background-color: #ddd;
+    color: black;
+}
+
+.seat.selected {
+    background-color: green;
+    color: white;
+}
+
+.seat.booked {
+    background-color: red;
+    color: white;
+    cursor: not-allowed;
+}
+
+#seats {
+    max-width: 350px;
+}
